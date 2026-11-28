@@ -2,7 +2,7 @@
 
 End-to-end **unsupervised machine learning** project that groups 100 Hyderabad restaurants into 10 business-meaningful segments using **K-Means** and **Hierarchical clustering**. It covers data cleaning, EDA, feature engineering, PCA, leakage-free validation, **MLflow experiment tracking**, **Gemini-generated segment analysis**, and an interactive **Streamlit dashboard**.
 
-**Type:** Clustering (Unsupervised) · **Live app:** [link] · **Report:** [link] · **Video:** [link]
+**Type:** Clustering (Unsupervised) · **Live app:** https://zomato-clustering-segmentation-n5ztybxeqf8uot8mcrgubc.streamlit.app/ · **Report:** https://docs.google.com/document/d/1NZ-kvB2otC3Ypol4sb-JFpoeA8TSZuiOG1bR0h9PsF8/edit?usp=sharing · **Video:** [link]
 **Dataset:** Kaggle, *Zomato Restaurant Clustering and Sentiment Analysis*
 
 ---
