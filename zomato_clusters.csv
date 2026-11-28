@@ -1,0 +1,101 @@
+Name,Cost,Cuisines,Avg_Rating,KMeans_Cluster,Hier_Cluster,Segment_Name
+Beyond Flavours,800.0,"Chinese, Continental, Kebab, European, South Indian, North Indian",4.28,8,1,Kebab & Barbecue Grills
+Paradise,800.0,"Biryani, North Indian, Chinese",4.7,2,6,Biryani & Indo-Chinese Restaurants
+Flechazo,1300.0,"Asian, Mediterranean, North Indian, Desserts",4.66,9,7,Premium Asian Dining
+Shah Ghouse Hotel & Restaurant,800.0,"Biryani, North Indian, Chinese, Seafood, Beverages",3.21,2,6,Biryani & Indo-Chinese Restaurants
+Over The Moon Brew Company,1200.0,"Asian, Continental, North Indian, Chinese, Mediterranean",4.34,1,3,Mid-Premium Multi-Cuisine Dining
+The Fisherman's Wharf,1500.0,"Seafood, Goan, North Indian, Continental, Asian",4.22,4,3,Premium Hotel Fine Dining
+eat.fit,500.0,"Healthy Food, North Indian, Continental, South Indian",3.2,7,4,South Indian & Andhra Family Restaurants
+Shah Ghouse Spl Shawarma,300.0,Lebanese,3.43,6,8,Single-Cuisine Casual Eateries
+Hyper Local,1000.0,"American, Chinese, North Indian, Kebab, South Indian",3.64,8,1,Kebab & Barbecue Grills
+Cream Stone,350.0,"Ice Cream, Desserts",3.845,0,2,Dessert & Bakery Spots
+Sardarji's Chaats & More,400.0,"Street Food, North Indian, Fast Food",3.25,3,9,Budget Fast Food (Low Rated)
+Barbeque Nation,1600.0,"Mediterranean, North Indian, Kebab, BBQ",4.12,8,1,Kebab & Barbecue Grills
+Absolute Sizzlers,750.0,"Continental, American, Chinese",3.62,6,0,Single-Cuisine Casual Eateries
+The Lal Street - Bar Exchange,1300.0,"North Indian, Italian, Finger Food",3.45,1,5,Mid-Premium Multi-Cuisine Dining
+AB's - Absolute Barbecues,1500.0,"European, Mediterranean, North Indian",4.88,1,7,Mid-Premium Multi-Cuisine Dining
+KFC,500.0,"Burger, Fast Food",2.85,3,9,Budget Fast Food (Low Rated)
+NorFest - The Dhaba,550.0,North Indian,4.03,6,0,Single-Cuisine Casual Eateries
+Hotel Zara Hi-Fi,400.0,"Chinese, North Indian",2.4,6,8,Single-Cuisine Casual Eateries
+10 Downing Street,1900.0,"North Indian, Chinese, Continental",3.8,1,0,Mid-Premium Multi-Cuisine Dining
+Pakwaan Grand,400.0,"North Indian, Chinese, Biryani",2.71,2,6,Biryani & Indo-Chinese Restaurants
+13 Dhaba,450.0,North Indian,3.48,6,8,Single-Cuisine Casual Eateries
+Jonathan's Kitchen - Holiday Inn Express & Suites,1900.0,"North Indian, Japanese, Italian, Salad, Sushi",3.535,4,5,Premium Hotel Fine Dining
+B-Dubs,1600.0,American,4.81,6,7,Single-Cuisine Casual Eateries
+Amul,150.0,"Ice Cream, Desserts",3.94,0,2,Dessert & Bakery Spots
+SKYHY,1400.0,"North Indian, Chinese, Continental",3.37,1,0,Mid-Premium Multi-Cuisine Dining
+Tiki Shack,1000.0,Continental,3.48,5,0,Trendy High-Engagement Hangouts
+Mustang Terrace Lounge,1300.0,"Mexican, Italian, North Indian, Chinese, Salad",3.31,1,5,Mid-Premium Multi-Cuisine Dining
+"3B's - Buddies, Bar & Barbecue",1100.0,"North Indian, Mediterranean, European",4.76,6,7,Single-Cuisine Casual Eateries
+Behrouz Biryani,600.0,"Mughlai, Biryani",2.825,2,8,Biryani & Indo-Chinese Restaurants
+Hunger Maggi Point,200.0,Fast Food,3.12,3,9,Budget Fast Food (Low Rated)
+Pot Pourri,900.0,"Andhra, South Indian, North Indian",3.32,7,4,South Indian & Andhra Family Restaurants
+Pista House,1000.0,"Bakery, North Indian, Mughlai, Juices, Chinese",3.23,1,5,Mid-Premium Multi-Cuisine Dining
+Marsala Food Company,700.0,"Arabian, North Indian, Chinese",3.46,1,0,Mid-Premium Multi-Cuisine Dining
+Club Rogue,900.0,"North Indian, Fast Food",2.88,3,9,Budget Fast Food (Low Rated)
+Mazzo - Marriott Executive Apartments,1700.0,"Italian, North Indian, South Indian, Asian",4.19,4,3,Premium Hotel Fine Dining
+Green Bawarchi Restaurant,700.0,"North Indian, Chinese, Biryani",3.49,2,6,Biryani & Indo-Chinese Restaurants
+Banana Leaf Multicuisine Restaurant,700.0,"Biryani, South Indian, North Indian, Chinese, Andhra",3.69,7,4,South Indian & Andhra Family Restaurants
+Kritunga Restaurant,500.0,"Andhra, Biryani, Hyderabadi, North Indian",3.47,2,6,Biryani & Indo-Chinese Restaurants
+The Glass Onion,1200.0,"North Indian, Continental, Italian, Asian",3.83,4,3,Premium Hotel Fine Dining
+Deli 9 Bistro,700.0,"Cafe, Continental, Desserts",3.82,0,2,Dessert & Bakery Spots
+Frio Bistro,1200.0,"European, Italian, Continental, Spanish",3.61,4,5,Premium Hotel Fine Dining
+Karachi Bakery,500.0,"Bakery, Fast Food, Desserts",3.8,0,2,Dessert & Bakery Spots
+Karachi Cafe,600.0,"Cafe, Desserts, Fast Food",3.715,0,2,Dessert & Bakery Spots
+The Foodie Monster Kitchen,500.0,"American, Wraps, Desserts",3.58,0,2,Dessert & Bakery Spots
+La La Land - Bar & Kitchen,1000.0,"Finger Food, North Indian, Kebab, Chinese",3.19,8,1,Kebab & Barbecue Grills
+Owm Nom Nom,900.0,"Chinese, Biryani, Andhra, North Indian",3.29,2,6,Biryani & Indo-Chinese Restaurants
+Ulavacharu,1400.0,"Andhra, North Indian, Chinese",3.225,1,5,Mid-Premium Multi-Cuisine Dining
+Shanghai Chef 2,800.0,"Chinese, Thai, Indonesian, Asian",3.06,9,0,Premium Asian Dining
+Udipi's Upahar,500.0,"South Indian, North Indian, Chinese",4.03,7,4,South Indian & Andhra Family Restaurants
+Mathura Vilas,500.0,"South Indian, North Indian, Chinese",2.82,7,4,South Indian & Andhra Family Restaurants
+Gal Punjab Di,800.0,"North Indian, Continental",3.61,6,0,Single-Cuisine Casual Eateries
+Hitech Bawarchi Food Zone,500.0,"Biryani, North Indian, Chinese",3.05,2,6,Biryani & Indo-Chinese Restaurants
+Biryanis And More,500.0,"North Indian, Biryani, Chinese",3.74,2,6,Biryani & Indo-Chinese Restaurants
+Diners Pavilion,1200.0,"Chinese, Continental, Italian",3.32,1,5,Mid-Premium Multi-Cuisine Dining
+Asian Meal Box,200.0,Asian,2.58,6,8,Single-Cuisine Casual Eateries
+Cafe Eclat,700.0,"Cafe, Bakery",3.59,5,0,Trendy High-Engagement Hangouts
+Feast - Sheraton Hyderabad Hotel,2500.0,"Modern Indian, Asian, Continental, Italian",4.22,4,3,Premium Hotel Fine Dining
+Being Hungry,450.0,"North Indian, Chinese",3.66,6,8,Single-Cuisine Casual Eateries
+Tempteys,350.0,"Desserts, Beverages",3.85,0,2,Dessert & Bakery Spots
+KS Bakers,200.0,"Bakery, Desserts, Fast Food",3.965,0,2,Dessert & Bakery Spots
+PourHouse7,1200.0,"North Indian, Continental, Chinese, Italian",3.86,4,5,Premium Hotel Fine Dining
+Prism Club & Kitchen,1200.0,"Kebab, Continental, Italian, North Indian",4.215,8,1,Kebab & Barbecue Grills
+Shree Santosh Dhaba Family Restaurant,500.0,"North Indian, Chinese, Fast Food",2.83,3,9,Budget Fast Food (Low Rated)
+Dine O China,850.0,"Chinese, Asian, Momos",3.37,9,0,Premium Asian Dining
+Hyderabad Chefs,600.0,"North Indian, Chinese",3.81,6,8,Single-Cuisine Casual Eateries
+Komatose - Holiday Inn Express & Suites,1500.0,"North Indian, Chinese, Japanese, Sushi",3.69,1,5,Mid-Premium Multi-Cuisine Dining
+Aromas@11SIX,750.0,"North Indian, Chinese, Mughlai, Biryani",3.46,2,6,Biryani & Indo-Chinese Restaurants
+Yum Yum Tree - The Arabian Food Court,1200.0,"North Indian, Hyderabadi",3.56,6,0,Single-Cuisine Casual Eateries
+The Tilt Bar Republic,1500.0,"North Indian, Continental, Italian",3.845,4,5,Premium Hotel Fine Dining
+The Indi Grill,1500.0,"BBQ, Asian, Modern Indian",4.6,9,7,Premium Asian Dining
+Urban Asia - Kitchen & Bar,1100.0,"Asian, Thai, Chinese, Sushi, Momos",3.65,9,0,Premium Asian Dining
+Eat India Company,1300.0,"North Indian, Mughlai, Beverages",3.26,6,0,Single-Cuisine Casual Eateries
+Labonel,1000.0,"Bakery, Desserts",3.915,0,2,Dessert & Bakery Spots
+Driven Cafe,600.0,"Cafe, Fast Food, Beverages",3.745,5,0,Trendy High-Engagement Hangouts
+Faasos,600.0,"Fast Food, Biryani, Desserts",3.03,0,2,Dessert & Bakery Spots
+Royal Spicy Restaurant,700.0,"North Indian, South Indian",3.74,7,4,South Indian & Andhra Family Restaurants
+The Old Madras Baking Company,350.0,Bakery,3.6161616161616164,5,0,Trendy High-Engagement Hangouts
+Squeeze @ The Lime,650.0,"Italian, North Indian, Chinese, Salad",3.815,1,5,Mid-Premium Multi-Cuisine Dining
+Khaan Saab,1100.0,"North Indian, Mughlai",3.8,6,0,Single-Cuisine Casual Eateries
+Olive Garden,700.0,"North Indian, Chinese, Continental, Biryani",3.76,2,6,Biryani & Indo-Chinese Restaurants
+Tandoori Food Works,500.0,"North Indian, Burger, Kebab",3.27,8,1,Kebab & Barbecue Grills
+Delhi-39,600.0,"North Indian, Chinese",2.975,6,8,Single-Cuisine Casual Eateries
+Al Saba Restaurant,750.0,"North Indian, Chinese, Seafood, Biryani, Hyderabadi",3.155,2,6,Biryani & Indo-Chinese Restaurants
+GD's,500.0,"Burger, American",3.96,6,8,Single-Cuisine Casual Eateries
+T Grill,700.0,"North Indian, Andhra, Biryani, Chinese",3.17,2,6,Biryani & Indo-Chinese Restaurants
+Momos Delight,200.0,Momos,3.725,6,8,Single-Cuisine Casual Eateries
+The Chocolate Room,600.0,"Cafe, Desserts",2.83,0,2,Dessert & Bakery Spots
+American Wild Wings,600.0,"American, Fast Food, Salad, Burger",3.9740259740259742,5,0,Trendy High-Engagement Hangouts
+Domino's Pizza,400.0,"Fast Food, Pizza",3.09,3,9,Budget Fast Food (Low Rated)
+Mohammedia Shawarma,150.0,"Street Food, Arabian",2.99,6,8,Single-Cuisine Casual Eateries
+Arena Eleven,1600.0,Continental,4.117647058823529,5,0,Trendy High-Engagement Hangouts
+Cascade - Radisson Hyderabad Hitec City,1800.0,"North Indian, Italian, Continental, Asian",4.26,4,3,Premium Hotel Fine Dining
+Collage - Hyatt Hyderabad Gachibowli,2800.0,"Continental, Italian, North Indian, Chinese, Asian",3.41,4,3,Premium Hotel Fine Dining
+Zing's Northeast Kitchen,550.0,"North Eastern, Momos",3.65,5,0,Trendy High-Engagement Hangouts
+Dunkin' Donuts,550.0,"Desserts, Cafe, Beverages, Burger, Fast Food",3.095,0,2,Dessert & Bakery Spots
+Desi Bytes,400.0,"North Indian, Chinese",2.9,6,8,Single-Cuisine Casual Eateries
+Hyderabadi Daawat,600.0,"Hyderabadi, Chinese, Mughlai",3.83,5,0,Trendy High-Engagement Hangouts
+Zega - Sheraton Hyderabad Hotel,1750.0,"Asian, Sushi",4.45,9,7,Premium Asian Dining
+Triptify,400.0,North Indian,3.55,6,8,Single-Cuisine Casual Eateries
+Chinese Pavilion,1000.0,"Chinese, Seafood",3.745,5,0,Trendy High-Engagement Hangouts

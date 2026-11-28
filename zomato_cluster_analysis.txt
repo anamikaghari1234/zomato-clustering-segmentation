@@ -1,0 +1,99 @@
+Source: Gemini AI (gemini-flash-latest)
+
+### Cluster 0: Dessert & Bakery Spots
+
+1. **Restaurant Segment:** Budget-friendly dessert parlors, bakeries, and quick-service cafes (Avg Cost: 508.33 vs. 872.0 overall).
+2. **Target Customer:** Price-conscious diners looking for low-cost desserts, bakery treats, cafe items, and fast food.
+3. **Marketing Strategies:**
+   * Offer combo deals pairing Desserts/Bakery goods with Cafe beverages or Fast Food to lift average ticket sizes closer to the 872.0 market benchmark.
+   * Run photo-sharing promotions to elevate visual content above the current 71.08 picture average.
+
+---
+
+### Cluster 1: Mid-Premium Multi-Cuisine Dining
+
+1. **Restaurant Segment:** High-spend, multi-cuisine dining with strong platform recognition (Avg Cost: 1254.17; Collections: 2.67).
+2. **Target Customer:** Diners willing to pay above average for extensive North Indian, Chinese, Continental, and Italian menus.
+3. **Marketing Strategies:**
+   * Feature their high collection presence (2.67) in advertising to attract multi-cuisine diners.
+   * Promote curated multi-course pairings combining popular North Indian and Chinese staples with Italian/Continental courses.
+
+---
+
+### Cluster 2: Biryani & Indo-Chinese Restaurants
+
+1. **Restaurant Segment:** Value-oriented, high-volume casual restaurants (Avg Cost: 661.54; Pictures: 23.15).
+2. **Target Customer:** Value-focused patrons seeking large-portion staples including Biryani, North Indian, Chinese, and Andhra dishes.
+3. **Marketing Strategies:**
+   * Implement service-recovery and food-quality initiatives to lift ratings above the below-average 3.39 mark.
+   * Run digital campaigns incentivizing diners to upload photos to improve visibility from the low 23.15 picture average.
+
+---
+
+### Cluster 3: Budget Fast Food (Low Rated)
+
+1. **Restaurant Segment:** Entry-level fast food and street food outlets struggling with customer satisfaction (Avg Cost: 483.33; Rating: 3.0).
+2. **Target Customer:** Highly price-sensitive individuals seeking low-cost Fast Food, Burgers, Street Food, and quick North Indian bites.
+3. **Marketing Strategies:**
+   * Revamp core Burger and Fast Food recipes and service standards to address the 3.0 rating.
+   * Upload professional food photography to upgrade profile pages currently averaging only 14.83 pictures.
+
+---
+
+### Cluster 4: Premium Hotel Fine Dining
+
+1. **Restaurant Segment:** Top-tier luxury dining with extensive cuisine diversity and high engagement (Avg Cost: 1730.0; Review Length: 79.44; Pictures: 168.1).
+2. **Target Customer:** High-income diners seeking multi-cuisine dining experiences across Italian, Continental, North Indian, and Asian cuisines.
+3. **Marketing Strategies:**
+   * Promote the segment’s strong 3.9 rating and comprehensive Italian/Continental menus through digital campaigns.
+   * Utilize customer review highlights from the lengthy reviews (79.44 words) alongside existing photo assets (168.1 pictures) in promotional materials.
+
+---
+
+### Cluster 5: Trendy High-Engagement Hangouts
+
+1. **Restaurant Segment:** Highly visual, moderate-spend cafes and hangouts (Avg Pictures: 177.78; Review Length: 78.61; Cost: 777.78).
+2. **Target Customer:** Social-media-active diners looking for Cafe, Bakery, Continental, and Fast Food options.
+3. **Marketing Strategies:**
+   * Highlight photogenic Cafe and Bakery presentations to leverage the cluster’s leading picture engagement (177.78 pictures).
+   * Pitch profiles for curated app collections, using the strong 3.75 rating and detailed review length (78.61 words) to increase collection representation from 0.44.
+
+---
+
+### Cluster 6: Single-Cuisine Casual Eateries
+
+1. **Restaurant Segment:** Focused-menu, below-average cost casual eateries (Avg Cuisines: 1.8; Avg Cost: 652.5).
+2. **Target Customer:** Everyday diners seeking straightforward, single-cuisine meals centered on North Indian and Chinese offerings.
+3. **Marketing Strategies:**
+   * Create focused lunch/dinner value platters centered around core North Indian and Chinese specialties.
+   * Encourage visual engagement to increase the low average picture count (34.2) closer to the 74.85 market average.
+
+---
+
+### Cluster 7: South Indian & Andhra Family Restaurants
+
+1. **Restaurant Segment:** Low-cost regional South Indian and Andhra dining (Avg Cost: 633.33; Rating: 3.47).
+2. **Target Customer:** Value-oriented patrons seeking regional staples like South Indian and Andhra dishes alongside North Indian and Chinese items.
+3. **Marketing Strategies:**
+   * Market regional combinations (South Indian and Andhra platters) to improve customer satisfaction and lift ratings above 3.47.
+   * Update online menus with clear dish photography to boost visual presence beyond the current 38.33 picture average.
+
+---
+
+### Cluster 8: Kebab & Barbecue Grills
+
+1. **Restaurant Segment:** Upper-mid-market grill and barbecue venues with market-leading collection counts (Avg Cost: 1016.67; Collections: 2.83).
+2. **Target Customer:** Diners willing to spend above average for specialized Kebab and North Indian preparations.
+3. **Marketing Strategies:**
+   * Feature their top-ranking collection status (2.83) in marketing to attract premium group diners.
+   * Promote barbecue tasting menus highlighting Kebab, North Indian, and Chinese options to maintain high check sizes and detailed reviews (59.65 review length).
+
+---
+
+### Cluster 9: Premium Asian Dining
+
+1. **Restaurant Segment:** Highly rated, premium Asian specialty dining (Avg Rating: 3.96; Avg Cost: 1216.67).
+2. **Target Customer:** High-spend diners looking for quality Asian, Chinese, Thai, and Sushi experiences.
+3. **Marketing Strategies:**
+   * Emphasize the benchmark-leading 3.96 rating in promotional campaigns focusing on Sushi and Thai specialties.
+   * Leverage the high picture count (99.17) and strong review depth (57.83 words) to pitch for more platform collection listings (currently 1.0).
