@@ -2,7 +2,7 @@
 
 Groups 100 Hyderabad restaurants into 10 business-meaningful segments using **K-Means** and **Hierarchical clustering**, tracks experiments with **MLflow**, uses the **Gemini API** to describe each segment and suggest marketing strategies, and presents everything in a **Streamlit** dashboard.
 
-**Type:** Clustering (Unsupervised) · **Live app:** [[Streamlit link]](https://zomato-clustering-segmentation-n5ztybxeqf8uot8mcrgubc.streamlit.app/) · **Video:** [link] · **Report:** [Google Doc link]
+**Type:** Clustering (Unsupervised) · **Live app:** [[Streamlit link]](https://zomato-clustering-segmentation-n5ztybxeqf8uot8mcrgubc.streamlit.app/) · **Video:** [link] · **Report:** (https://docs.google.com/document/d/1NZ-kvB2otC3Ypol4sb-JFpoeA8TSZuiOG1bR0h9PsF8/edit?usp=sharing)
 
 ## Problem
 Restaurants on Zomato differ widely in price, cuisine and customer engagement. Segmenting them supports targeted promotions, better recommendations and peer benchmarking for restaurant owners.
